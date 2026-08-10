@@ -1,0 +1,36 @@
+{
+  "employees": [
+    {
+      "ename": "Premkumar",
+      "email": "prem@gmail.com",
+      "designation": "Pyhton Developer",
+      "id": "101"
+    },
+    {
+      "id": "102",
+      "ename": "Pradeep",
+      "email": "pradeep@gmail.com",
+      "designation": "Tester"
+    },
+    {
+      "id": "103",
+      "ename": "Tharanesh",
+      "email": "Tharanesh@gmail.com",
+      "designation": "Java Developer"
+    },
+    {
+      "ename": "Ram",
+      "email": "ram@gmail.com",
+      "designation": "Devops  Enginner",
+      "id": "T-wsaBUOkEA"
+    },
+    {
+      "ename": "Sam",
+      "email": "s@gmail.com",
+      "designation": "PHP developer",
+      "id": "7uTq-o4Ir_k"
+    }
+  ],
+  "students": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
