@@ -18,7 +18,9 @@ const App = () => {
         {path:"update-emp/:id",element:<UpdataEmp/>}
        ],
      },
-  ]);
+  ],{
+      basename: "/employee-management-system",
+    });
 
   return <RouterProvider router={routes}/>
 }
